@@ -27,7 +27,7 @@ Install the IPU camera stack. The easiest way is one of the two metapackages, wh
 
 Either metapackage pulls in the full stack for both IPU6 and IPU7/IPU8. The components, and the dependencies they drag in automatically, are:
 
-- `ipu7-camera-hal` — the shared `libcamhal` adaptor plus the IPU7/IPU8 HAL plugins and per-platform configs. It automatically pulls in `ipu7-camera-bins` (firmware and proprietary binaries), which in turn pulls in `intel-ipu8-firmware`.
+- `ipu7-camera-hal` — the shared `libcamhal` adaptor plus the IPU7/IPU8 HAL plugins and per-platform configs. It automatically pulls in `ipu7-camera-bins` (proprietary binaries), which in turn pulls in `intel-vsc-firmware` for the IPU7 and IPU8 firmware.
 - `ipu6-camera-hal` — the IPU6 HAL plugins and per-platform configs (`/usr/share/camera/`). Note that this package no longer ships a camera HAL of its own: the `libcamhal` adaptor comes from `ipu7-camera-hal`. It automatically pulls in `ipu6-camera-bins` (firmware and proprietary binaries).
 - `dkms-ipu7` / `akmod-ipu7` — the out-of-tree IPU7 kernel module (`intel-ipu7-psys`). The Intel CVS (`intel_cvs`) sensing-controller module they rely on is in the kernel since 7.2 and is no longer shipped here (see below).
 - `dkms-ipu6` / `akmod-ipu6` — the IPU6 kernel modules, including the sensor drivers.
