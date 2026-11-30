@@ -2,7 +2,7 @@
 
 Name:           ipu-camera
 Version:        1
-Release:        7%{?dist}
+Release:        8%{?dist}
 Summary:        Metapackages for the Intel IPU MIPI camera stack
 License:        MIT
 URL:            https://github.com/negativo17/ipu-camera
@@ -62,6 +62,9 @@ install -p -m 0644 %{SOURCE0} %{SOURCE1} %{SOURCE2} %{SOURCE3} .
 %doc *.md
 
 %changelog
+* Mon Nov 30 2026 Simone Caronni <negativo17@gmail.com> - 1-8
+- Update documentation for the PSYS module loading.
+
 * Mon Nov 30 2026 Simone Caronni <negativo17@gmail.com> - 1-7
 - Update documentation, the IPU8 firmware is now in linux-firmware.
 
